@@ -1,0 +1,12 @@
+setuptools
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+Flask
+joblib
+mlflow
+kfp
+imbalanced-learn
+redis

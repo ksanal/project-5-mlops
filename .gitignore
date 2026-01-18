@@ -1,0 +1,10 @@
+venv/
+mlruns/
+mlops_project_5.egg-info/
+__pycache__
+artifacts/
+mlflow.db
+logs/
+
+
+
